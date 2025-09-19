@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: hsl(210 20% 95%);
+    color: hsl(210 30% 15%);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-accent text-white px-6 py-3 rounded-md font-semibold hover:bg-accent/90 transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface border border-gray-300 text-primary px-6 py-3 rounded-md font-semibold hover:bg-gray-50 transition-colors duration-200;
+  }
+  
+  .card {
+    @apply bg-surface rounded-lg shadow-card p-6;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent;
+  }
+}
