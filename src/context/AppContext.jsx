@@ -27,7 +27,10 @@ export const AppProvider = ({ children }) => {
       characterDescriptions: { protagonist: 'Young explorer with backpack' },
       sceneDescriptions: { scene1: 'Ancient forest clearing' },
       createdAt: new Date().toISOString(),
-      storyboardPanels: []
+      storyboardPanels: [],
+      videoPrompts: [],
+      generatedVideos: [],
+      selectedScriptModel: 'google/gemini-2.0-flash-001'
     }
   ])
 
@@ -36,7 +39,10 @@ export const AppProvider = ({ children }) => {
       projectId: uuidv4(),
       ...projectData,
       createdAt: new Date().toISOString(),
-      storyboardPanels: []
+      storyboardPanels: [],
+      videoPrompts: [],
+      generatedVideos: [],
+      selectedScriptModel: 'google/gemini-2.0-flash-001'
     }
     setProjects(prev => [...prev, newProject])
     return newProject
